@@ -31,4 +31,4 @@ Experimental dataset of LoRaWAN radio link quality (**RSSI** and **SNR**) collec
 
 If you use this dataset in your research, please cite the corresponding Bachelor's Thesis (*Trabajo Fin de Grado*):
 
-M. Alarcón, "Caracterización experimental de cobertura LoRaWAN en un edificio público para aplicaciones de monitorización ambiental en el marco de la iniciativa Living Lab Albacete", Universidad de Castilla-La Mancha (UCLM), 2026.
+Alarcón M., "Caracterización experimental de cobertura LoRaWAN en un edificio público para aplicaciones de monitorización ambiental en el marco de la iniciativa Living Lab Albacete", Universidad de Castilla-La Mancha (UCLM), 2026.
